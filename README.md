@@ -135,7 +135,7 @@ src
 │   │       ├── Config
 │   │       ├── Controller
 │   │       ├── Service
-│   │       └── LeetScanApplication.java
+│   │       └── GitScanApplication.java
 │   │
 │   └── resources
 │       ├── static
