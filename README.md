@@ -130,7 +130,7 @@ Retrieved repository context is passed to Gemini, which generates an accurate an
 src
 ├── main
 │   ├── java
-│   │   └── com.shreyansh.LeetScan
+│   │   └── com.project
 │   │       ├── Agent
 │   │       ├── Config
 │   │       ├── Controller
